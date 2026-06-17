@@ -1,0 +1,15 @@
+# MRS build output
+obj/
+Debug/
+.mrs/
+
+# MRS IDE files
+CH32V307VCT.launch
+.wvproj
+.template
+
+# Editor temp files
+*.swp
+*.swo
+*~
+.DS_Store
